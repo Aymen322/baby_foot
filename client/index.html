@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BabyFoot Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>BabyFoot Manager</h1>
+            <div class="stats">
+                <span id="ongoing-count">Ongoing games: 0</span>
+            </div>
+        </header>
+
+        <main>
+            <section class="game-form-section">
+                <h2>Create New Game</h2>
+                <form id="game-form">
+                    <div class="team">
+                        <h3>Team 1</h3>
+                        <input type="text" id="player1-team1" placeholder="Player 1" required>
+                        <input type="text" id="player2-team1" placeholder="Player 2 (optional)">
+                    </div>
+                    
+                    <div class="team">
+                        <h3>Team 2</h3>
+                        <input type="text" id="player1-team2" placeholder="Player 1" required>
+                        <input type="text" id="player2-team2" placeholder="Player 2 (optional)">
+                    </div>
+                    
+                    <button type="submit">Create Game</button>
+                </form>
+            </section>
+
+            <section class="games-section">
+                <h2>Games</h2>
+                <div id="games-list">
+                    <!-- Games will be dynamically inserted here -->
+                </div>
+            </section>
+
+            <!-- Bonus Chat Section -->
+            <section class="chat-section">
+                <h2>Chat</h2>
+                <div id="chat-messages">
+                    <!-- Messages will be dynamically inserted here -->
+                </div>
+                <form id="chat-form">
+                    <input type="text" id="username" placeholder="Your name" required>
+                    <input type="text" id="message" placeholder="Type your message..." required>
+                    <button type="submit">Send</button>
+                </form>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
